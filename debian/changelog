@@ -1,3 +1,21 @@
+childe (0.2.0) focal; urgency=medium
+
+  [ rego-port-bot ]
+  * feat: name workspaces after their apps, and work in i3 as well as sway
+  * fix(debian): declare the packages childe runs
+
+  [ Joseph Moon ]
+  * fedora: add generated Makefile with DESTDIR-aware install targets
+  * fedora: add generated RPM spec and COPR build entry point
+  * fedora: build with Packit (PR checks, unstable on push, testing on release)
+
+  [ Carlos Fernandez ]
+  * fedora: regenerate packaging from debian/ at upstream main ef27271
+  * fedora: regenerate packaging from debian/ at upstream main fc05502
+  * fedora: regenerate packaging with the updated generator
+
+ -- Regolith Linux <regolith.linux@gmail.com>  Wed, 30 Dec 2026 08:40:03 -0800
+
 childe (0.1.5) focal; urgency=medium
 
   [ rego-port-bot ]
